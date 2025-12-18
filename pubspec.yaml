@@ -1,0 +1,34 @@
+name: flutter_nhom5
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.9.0 <4.0.0' # Đã chỉnh lại thành phạm vi phiên bản chuẩn hơn
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Giao diện
+  cupertino_icons: ^1.0.8
+
+  # Xử lý API, Lưu trữ và Quốc tế hóa
+  http: ^0.13.6
+  shared_preferences: ^2.2.2
+  dio: ^5.9.0
+  intl: ^0.19.0 # Thêm số 0 sau 0.19 để rõ ràng hơn
+  url_launcher: ^6.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Khai báo Assets phải được căn lề chính xác
+  assets:
+   - assets/images/
